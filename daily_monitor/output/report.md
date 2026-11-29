@@ -1,6 +1,6 @@
-# Morning portfolio report — 2026-11-28
+# Morning portfolio report — 2026-11-29
 
-Generated 2026-11-28T16:12:27.290088+00:00. Completed exchange sessions only.
+Generated 2026-11-29T16:17:07.854365+00:00. Completed exchange sessions only.
 Coverage: 169/170 priced; 150 rotating candidates from 10175 mapped WLS listings (10420 source records). Snapshot as of 2026-10-12.
 Portfolio decision: **BLOCKED**.
 Geographic-limit basis: listing-exchange country; benchmark coverage 96.58%.
