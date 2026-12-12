@@ -1,7 +1,7 @@
 # Morning portfolio report — 2026-12-12
 
-Generated 2026-12-12T00:30:50.736756+00:00. Completed exchange sessions only.
-Coverage: 109/170 priced; 150 rotating candidates from 10175 mapped WLS listings (10420 source records). Snapshot as of 2026-10-12.
+Generated 2026-12-12T23:07:08.725343+00:00. Completed exchange sessions only.
+Coverage: 158/170 priced; 150 rotating candidates from 10175 mapped WLS listings (10420 source records). Snapshot as of 2026-10-12.
 Portfolio decision: **BLOCKED**.
 Geographic-limit basis: listing-exchange country; benchmark coverage 96.58%.
 Initial portfolio trades: USD 0 commission (owner confirmed).
@@ -31,15 +31,15 @@ This dated manual snapshot is not automatically refreshed or reconciled to curre
 | SYRE | HOLD | 2026-12-11 | CURRENT |
 | ORKA | HOLD | 2026-12-11 | CURRENT |
 | 603268.SS | HOLD | 2026-12-11 | CURRENT |
-| AKFIS.IS | HOLD | — | UNAVAILABLE |
+| AKFIS.IS | HOLD | 2026-12-11 | CURRENT |
 | ACICO.KW | HOLD | — | UNAVAILABLE |
 | 8362.T | HOLD | 2026-12-11 | CURRENT |
 | 8393.T | HOLD | 2026-12-11 | CURRENT |
 | 7389.T | HOLD | 2026-12-11 | CURRENT |
 | 8392.T | HOLD | 2026-12-11 | CURRENT |
-| CUPID.NS | HOLD | — | UNAVAILABLE |
+| CUPID.NS | HOLD | 2026-12-11 | CURRENT |
 | 0622.HK | HOLD | 2026-12-11 | CURRENT |
-| ASB.WA | HOLD | — | UNAVAILABLE |
+| ASB.WA | HOLD | 2026-12-11 | CURRENT |
 
 Portfolio risk: Aggregate risk unavailable until all holdings are valued; 20 current holdings versus target 12–15.
 
@@ -67,6 +67,6 @@ No recent accessible headlines returned (not evidence of no news).
 **MBX** — Insufficient/neutral fundamental context. P/E None; revenue growth None; margin 0.0; debt/equity 0.696; FCF -54004752.
 No recent accessible headlines returned (not evidence of no news).
 
-Data failures: 61 (see audit.json).
+Data failures: 12 (see audit.json).
 Research only. HOLD includes abstention. Models may fail under regime changes; costs/FX/taxes/liquidity can erase gains. No trades are executed.
 Returns use adjusted prices; valuation uses raw closes. Error bands are heuristics, not calibrated confidence intervals.
