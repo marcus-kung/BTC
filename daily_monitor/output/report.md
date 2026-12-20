@@ -1,7 +1,7 @@
-# Morning portfolio report — 2026-12-19
+# Morning portfolio report — 2026-12-20
 
-Generated 2026-12-19T13:16:03.574206+00:00. Completed exchange sessions only.
-Coverage: 166/170 priced; 150 rotating candidates from 10175 mapped WLS listings (10420 source records). Snapshot as of 2026-10-12.
+Generated 2026-12-20T13:20:10.244766+00:00. Completed exchange sessions only.
+Coverage: 158/170 priced; 150 rotating candidates from 10175 mapped WLS listings (10420 source records). Snapshot as of 2026-10-12.
 Portfolio decision: **BLOCKED**.
 Geographic-limit basis: listing-exchange country; benchmark coverage 96.58%.
 Initial portfolio trades: USD 0 commission (owner confirmed).
@@ -52,7 +52,7 @@ WLS benchmark: Supply an authorised WLS benchmark ticker; no proxy silently subs
 ### Current fundamental context and recent headlines
 Up to five holdings/candidates shown; all fundamentals and headlines are in audit.json. Snapshot ratios are descriptive, not point-in-time backtest inputs. Headlines require manual relevance and full-text checks; no sentiment score is inferred.
 
-**MU** — Profitable with positive reported revenue growth. P/E 7.755795; revenue growth 3.663; margin 0.69306; debt/equity 2.576; FCF 43818373120.
+**MU** — Profitable with positive reported revenue growth. P/E 7.755795; revenue growth 3.663; margin 0.69306; debt/equity 2.576; FCF 47328374784.
 No recent accessible headlines returned (not evidence of no news).
 
 **CLMT** — Loss-making on reported margin. P/E None; revenue growth 0.561; margin -0.0373; debt/equity None; FCF 305112512.
@@ -67,6 +67,6 @@ No recent accessible headlines returned (not evidence of no news).
 **MBX** — Insufficient/neutral fundamental context. P/E None; revenue growth None; margin 0.0; debt/equity 0.696; FCF -54004752.
 No recent accessible headlines returned (not evidence of no news).
 
-Data failures: 4 (see audit.json).
+Data failures: 12 (see audit.json).
 Research only. HOLD includes abstention. Models may fail under regime changes; costs/FX/taxes/liquidity can erase gains. No trades are executed.
 Returns use adjusted prices; valuation uses raw closes. Error bands are heuristics, not calibrated confidence intervals.
