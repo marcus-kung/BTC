@@ -1,7 +1,7 @@
-# Morning portfolio report — 2026-12-25
+# Morning portfolio report — 2026-12-26
 
-Generated 2026-12-25T14:47:42.074472+00:00. Completed exchange sessions only.
-Coverage: 165/170 priced; 150 rotating candidates from 10175 mapped WLS listings (10420 source records). Snapshot as of 2026-10-12.
+Generated 2026-12-26T14:11:42.722999+00:00. Completed exchange sessions only.
+Coverage: 164/170 priced; 150 rotating candidates from 10175 mapped WLS listings (10420 source records). Snapshot as of 2026-10-12.
 Portfolio decision: **BLOCKED**.
 Geographic-limit basis: listing-exchange country; benchmark coverage 96.58%.
 Initial portfolio trades: USD 0 commission (owner confirmed).
@@ -30,16 +30,16 @@ This dated manual snapshot is not automatically refreshed or reconciled to curre
 | RVMD | HOLD | 2026-12-24 | CURRENT |
 | SYRE | HOLD | 2026-12-24 | CURRENT |
 | ORKA | HOLD | 2026-12-24 | CURRENT |
-| 603268.SS | HOLD | 2026-12-25 | CURRENT |
-| AKFIS.IS | HOLD | 2026-12-24 | CURRENT |
+| 603268.SS | HOLD | — | UNAVAILABLE |
+| AKFIS.IS | HOLD | — | UNAVAILABLE |
 | ACICO.KW | HOLD | — | UNAVAILABLE |
-| 8362.T | HOLD | 2026-12-25 | CURRENT |
-| 8393.T | HOLD | 2026-12-25 | CURRENT |
-| 7389.T | HOLD | 2026-12-25 | CURRENT |
-| 8392.T | HOLD | 2026-12-25 | CURRENT |
-| CUPID.NS | HOLD | 2026-12-24 | CURRENT |
-| 0622.HK | HOLD | 2026-12-24 | CURRENT |
-| ASB.WA | HOLD | 2026-12-23 | CURRENT |
+| 8362.T | HOLD | — | UNAVAILABLE |
+| 8393.T | HOLD | — | UNAVAILABLE |
+| 7389.T | HOLD | — | UNAVAILABLE |
+| 8392.T | HOLD | — | UNAVAILABLE |
+| CUPID.NS | HOLD | — | UNAVAILABLE |
+| 0622.HK | HOLD | — | UNAVAILABLE |
+| ASB.WA | HOLD | — | UNAVAILABLE |
 
 Portfolio risk: Aggregate risk unavailable until all holdings are valued; 20 current holdings versus target 12–15.
 
@@ -67,6 +67,6 @@ No recent accessible headlines returned (not evidence of no news).
 **MBX** — Insufficient/neutral fundamental context. P/E None; revenue growth None; margin 0.0; debt/equity 0.696; FCF -54004752.
 No recent accessible headlines returned (not evidence of no news).
 
-Data failures: 5 (see audit.json).
+Data failures: 113 (see audit.json).
 Research only. HOLD includes abstention. Models may fail under regime changes; costs/FX/taxes/liquidity can erase gains. No trades are executed.
 Returns use adjusted prices; valuation uses raw closes. Error bands are heuristics, not calibrated confidence intervals.
