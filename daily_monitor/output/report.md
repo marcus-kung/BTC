@@ -1,6 +1,6 @@
-# Morning portfolio report — 2026-12-26
+# Morning portfolio report — 2026-12-27
 
-Generated 2026-12-26T14:11:42.722999+00:00. Completed exchange sessions only.
+Generated 2026-12-27T14:35:44.726227+00:00. Completed exchange sessions only.
 Coverage: 164/170 priced; 150 rotating candidates from 10175 mapped WLS listings (10420 source records). Snapshot as of 2026-10-12.
 Portfolio decision: **BLOCKED**.
 Geographic-limit basis: listing-exchange country; benchmark coverage 96.58%.
@@ -67,6 +67,6 @@ No recent accessible headlines returned (not evidence of no news).
 **MBX** — Insufficient/neutral fundamental context. P/E None; revenue growth None; margin 0.0; debt/equity 0.696; FCF -54004752.
 No recent accessible headlines returned (not evidence of no news).
 
-Data failures: 113 (see audit.json).
+Data failures: 122 (see audit.json).
 Research only. HOLD includes abstention. Models may fail under regime changes; costs/FX/taxes/liquidity can erase gains. No trades are executed.
 Returns use adjusted prices; valuation uses raw closes. Error bands are heuristics, not calibrated confidence intervals.
